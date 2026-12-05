@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f2ede5" />
+    <meta
+      name="description"
+      content="Jacaranda Corner — an interactive three.js study of a cream-white terrace in Kirribilli, Sydney, framed by seven flowering jacarandas."
+    />
+    <title>Jacaranda Corner · Sydney</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f2e7d4'/%3E%3Ccircle cx='32' cy='32' r='13' fill='%237b63b6'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./src/style.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./vendor/three.module.js",
+          "three/addons/": "./vendor/addons/"
+        }
+      }
+    </script>
+  </head>
+  <body data-period="day">
+    <div class="grain" aria-hidden="true"></div>
+
+    <div class="page">
+      <header class="masthead">
+        <div class="identity">
+          <p class="kicker"><span class="kicker-line"></span>STUDY Nº 07 · KIRRIBILLI</p>
+          <h1>Jacaranda <em>Corner</em></h1>
+          <p class="sub">
+            A cream-white terrace on a quiet Sydney corner, held beneath seven
+            flowering jacarandas. Built in three.js, painted in three tones.
+          </p>
+        </div>
+
+        <div class="controls">
+          <div class="periods" role="group" aria-label="切换时段">
+            <button class="period is-active" type="button" data-period="day" aria-pressed="true">
+              <span>白天</span><small>DAY</small>
+            </button>
+            <button class="period" type="button" data-period="dusk" aria-pressed="false">
+              <span>黄昏</span><small>DUSK</small>
+            </button>
+            <button class="period" type="button" data-period="night" aria-pressed="false">
+              <span>夜晚</span><small>NIGHT</small>
+            </button>
+          </div>
+          <button class="reset" type="button" id="reset">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5.2 12a6.8 6.8 0 1 0 1.9-4.7" />
+              <path d="M4.4 4.2v4.1h4.1" />
+            </svg>
+            <span>复位</span><small>RESET</small>
+          </button>
+        </div>
+      </header>
+
+      <main class="stage-wrap">
+        <div class="stage" id="stage">
+          <canvas id="scene" aria-label="可交互的悉尼蓝花楹街角微缩场景"></canvas>
+
+          <div class="stage-top">
+            <span class="pill coords">33.8688° S · 151.2093° E</span>
+            <span class="pill clock"><i class="dot" aria-hidden="true"></i><span id="nowLabel">DAYLIGHT · 15:40</span></span>
+          </div>
+
+          <div class="stage-bottom">
+            <div class="pill caption">
+              <span class="caption-no">01</span>
+              <span class="caption-text">
+                <strong>JACARANDA CORNER</strong>
+                <em>seven trees · one cream terrace</em>
+              </span>
+            </div>
+            <div class="hints" aria-hidden="true">
+              <span>拖拽旋转</span>
+              <span>滚轮缩放</span>
+              <span>点击树冠 · 落花</span>
+            </div>
+          </div>
+
+          <div class="loading" id="loading">
+            <div class="loading-mark" aria-hidden="true"><span></span></div>
+            <p>正在生长庭院</p>
+            <small>GROWING THE COURTYARD</small>
+          </div>
+        </div>
+      </main>
+
+      <footer class="colophon">
+        <div class="colophon-left">
+          <span class="mark">J<span>·</span>C</span>
+          <p>Seven jacarandas, one corner.<br />A quiet study in violet and cream.</p>
+        </div>
+        <div class="colophon-mid">
+          <span class="rule"></span>
+          <p>拖拽旋转 · 滚轮缩放 · 点击花冠</p>
+          <span class="rule"></span>
+        </div>
+        <div class="colophon-right">
+          <p>THREE.JS STUDY<br />KIRRIBILLI · SYDNEY</p>
+        </div>
+      </footer>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

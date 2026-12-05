@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Local Chrome QA profiles (contain browser history / cookies / login data)
+.tmp/
+chrome-prof*/
+work/chrome-prof*/
+
+# Build output
+dist/
+
+# Empty placeholder
+房子桂花.txt
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db

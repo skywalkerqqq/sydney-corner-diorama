@@ -1,0 +1,17 @@
+{
+  "name": "osmanthus-corner",
+  "version": "1.0.0",
+  "description": "Interactive Sydney osmanthus street-corner diorama in three.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  },
+  "keywords": [],
+  "author": "skywalkerqqq",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "three": "^0.180.0"
+  }
+}
